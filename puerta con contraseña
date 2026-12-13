@@ -1,0 +1,9 @@
+let contraseña = prompt("Ingresa la contraseña");
+
+if (contraseña == "1234") {
+    console.log("¡Contraseña correcta!");
+    console.log("La puerta se ha abierto");
+} else {
+    console.log("Contraseña incorrecta");
+    console.log("La puerta sigue cerrada");
+}
